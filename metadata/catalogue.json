@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-jobin1600",
+  "source_url": "https://www.metmuseum.org/art/collection/search/352225",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "New Künstlichs Modelbuch",
+    "accessionNumber": "19.158(1-48)",
+    "objectDate": "1600",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 6 5/16 x 8 1/4 in. (16 x 21 cm)",
+    "creditLine": "Rogers Fund, 1919",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 83419,
+        "role": "Publisher",
+        "name": "Bernhard Jobin",
+        "constituentULAN_URL": "(not assigned)",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q2660980",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "45 pages of designs. Rogers Fund, 1919."
+  },
+  "provenance": [
+    {
+      "entry_as_listed": "Vendor: E. Weyhe Gallery , 708 Lexington Ave, NY",
+      "source_url": "https://www.metmuseum.org/art/collection/search/352225"
+    }
+  ],
+  "exhibition_history": [
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/352225"
+    }
+  ],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 27 h, Strange-Trans.Bibl.Soc.VII.229.34, Univ.Cat.II.p. 1389 (1596), Bocher 148 (undated), Whiting 874, Jessen 893, Lipperheide 592.3897, S.K.B. 1493, T.-B. XIX, p. 25.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/352225"
+    }
+  ],
+  "references": [
+    {
+      "citation_as_listed": "Staatliche Museen zu Berlin Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin. Berlin and Leipzig, 1939, cat. no. 1493.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/352225",
+      "title": "Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin",
+      "author_as_listed": "Staatliche Museen zu Berlin",
+      "links": []
+    },
+    {
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 27 h.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/352225",
+      "title": "Bibliographie der Modelbücher",
+      "author_as_listed": "Arthur Lotz",
+      "links": []
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/352225",
+      "role": "Museum object record",
+      "object_id": 352225
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/352225",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "jobin1600",
+    "title": "New Künstlichs Modelbuch",
+    "author": "",
+    "publisher": "Bernhard Jobin",
+    "place": "Strasbourg",
+    "country": "France (then Holy Roman Empire)",
+    "year": "1600",
+    "year_note": "editions 1579, 1582, 1586, 1588, 1589, 1596, 1598, 1600 (Lotz, via Met)",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "19.158(1-48)",
+    "record_url": "https://www.metmuseum.org/art/collection/search/352225",
+    "rights": "Public domain (Met Open Access)",
+    "rights_source": "Met record: 'Public Domain'",
+    "images": "DP363400-DP363453",
+    "chart_plates": "",
+    "notes": "45 pages of designs. Rogers Fund, 1919.",
+    "lat": "48.5734",
+    "lon": "7.7521",
+    "status": "partly digitised (88 charts)",
+    "first_edition": "1579",
+    "copied_from": "quentel1529",
+    "copied_note": "Met: many patterns taken from earlier books (Da Sera, Vavassore, Pagano, Quentel with Schönsperger patterns), many exact copies."
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "recorded"
+  }
+}

@@ -9,3 +9,5 @@ Extracted from [Sjonabok at 95e1da9a465e](https://github.com/HiDefTextiles/Sjona
 [Browse the motif gallery](https://hideftextiles.github.io/sjonabok-data-jobin1600/).
 
 [Browse source images and licence information](images/README.md).
+
+[Browse catalogue metadata and references](metadata/README.md).
