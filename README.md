@@ -7,3 +7,5 @@ Source record and rights: [The Metropolitan Museum of Art](https://www.metmuseum
 Extracted from [Sjonabok at 95e1da9a465e](https://github.com/HiDefTextiles/Sjonabok/tree/95e1da9a465e922baab56e9cf1b975b8845d2edd). To generate gallery data, run `make gallery-data BOOKS_DIR=/path/to/sjonabok-data-jobin1600/patterns/books` from the Sjonabok checkout.
 
 [Browse the motif gallery](https://hideftextiles.github.io/sjonabok-data-jobin1600/).
+
+[Browse source images and licence information](images/README.md).
