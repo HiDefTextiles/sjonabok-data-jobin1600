@@ -58,6 +58,20 @@
       "title": "Bibliographie der Modelbücher",
       "author_as_listed": "Arthur Lotz",
       "links": []
+    },
+    {
+      "title": "Design Elements of Renaissance Embroidery, vol. 1",
+      "url": "https://archive.org/details/CEPRDesignElements2016",
+      "year": 2016,
+      "role": "secondary chart reference",
+      "scope": "Selected Jobin charts. The bibliography cites the Met’s 1600 copy, object 352225."
+    },
+    {
+      "title": "Early Modern Embroidery and Lace Pattern Books: 2017 Index",
+      "url": "https://archive.org/details/Hough2017EarlyModernCEPR",
+      "year": 2017,
+      "role": "bibliographic index",
+      "scope": "Bibliographic index for identifying editions and scan witnesses."
     }
   ],
   "linked_records": [
