@@ -57,7 +57,10 @@ input[name="chart-filter"]:focus-visible + label { outline: 2px solid var(--blue
   .comparison figcaption { padding: .35rem; font-size: .875rem; }
 }
 .difference-key { margin: .45rem .75rem; font-size: .8rem; }
-.difference-key span { display: inline-block; margin-right: .65rem; }
+.difference-key span {
+  display: inline-block;
+  margin-right: .65rem;
+}
 .difference-key span::before {
   display: inline-block;
   content: "";
