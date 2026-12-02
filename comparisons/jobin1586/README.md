@@ -6,4 +6,4 @@ These are automatic candidate shape matches. A repeated small component alone ca
 
 The comparison found 745 candidate component pairs, including 123 exact overlaps. The largest candidate links archive page n82 in 1586 to plate 41 in 1600, at 0.994 intersection over union (518 and 517 filled cells).
 
-Input snapshots: [jobin1586](https://github.com/HiDefTextiles/sjonabok-data-jobin1586/tree/5c704c25be1d322ece814ba0365f3ccefa46159b) and [jobin1600](https://github.com/HiDefTextiles/sjonabok-data-jobin1600/tree/7ab743e89bd4863420537964c0e8a63bebdd4a01).
+Input snapshots: [jobin1586](https://github.com/sjonabok/sjonabok-data-jobin1586/tree/5c704c25be1d322ece814ba0365f3ccefa46159b) and [jobin1600](https://github.com/sjonabok/sjonabok-data-jobin1600/tree/7ab743e89bd4863420537964c0e8a63bebdd4a01).
